@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&display=swap"
+      rel="stylesheet"
+    />
+    <title>To-do list</title>
+  </head>
+  <body>
+    <header>
+      <h1 id="heading">To-do list</h1>
+    </header>
+
+    <div class="add">
+        <input
+          id="textInput"
+          type="text"
+          class="textBox"
+          placeholder="Add a task"
+        />
+        <button id="submitButton" class="submit">
+          <i class="fa-solid fa-plus"></i>
+        </button>
+    </div>
+
+    <div id="listBox">
+      
+    </div>
+
+    <footer>
+      <button id="checkAll">
+        <i class="fa-solid fa-clipboard-check"></i>
+      </button>
+      <button id="deleteAll" title="Delete all tasks"><i class="fa-solid fa-trash"></i></button>
+    </footer>
+    <script src="./index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+* {
+  padding: 0;
+  margin: 0;
+  padding: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  background-color: #fffbde;
+  font-family: cursive;
+}
+
+header {
+  background-color: #e14434;
+  width: 100%;
+  height: 7rem;
+  border: 1px solid transparent;
+  border-radius: 0 0 50% 50%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fffef4;
+  
+}
+
+#inputNumber {
+  width: 15rem;
+  padding: 0.5rem;
+  border: 1px solid rgb(107, 107, 107);
+  border-radius: 1rem;
+  background-color:#fffef4;
+}
+
+#inputNumber:focus{
+    box-shadow: 0 0 8px grey;
+}
+
+#input {
+    width: 70%;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.buttons {
+    width: 5rem;
+    border: 1px solid transparent;
+    background-color: #e14434;
+    color: #fffef4;
+    border-radius: 2rem;
+}
+
+.buttons:hover:enabled{
+    background-color: #ab3326;
+    cursor: pointer;
+}
+
+button:disabled {
+  background-color: gray;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+footer {
+  margin-top: auto;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 1rem;
+  align-items: center;
+}
+
+footer > p {
+  color:#ab3326;
+  font-weight: bold;
+}
+
+#restartGame {
+  height: 2rem;
+  width: 7rem;
+}
+
+#information {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  text-align: center;
+  color:#ab3326;
+  font-weight: bold;
+}
